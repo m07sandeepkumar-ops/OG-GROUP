@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OG Group - UI/UX, Web Development & Digital Marketing</title>
+  <style>
+    /* Reset and base */
+    body, h1, h2, h3, p, ul {
+      margin: 0; padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7fa;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(45deg, #0066cc, #004a99);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      animation: fadeInDown 1s ease forwards;
+    }
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
+      font-weight: 500;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #004a99;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 18px;
+      font-weight: 600;
+      font-size: 1em;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+    nav a:hover, nav a:focus {
+      background-color: #003366;
+      outline: none;
+    }
+
+    /* Container for content */
+    .container {
+      max-width: 1100px;
+      margin: 40px auto 80px auto;
+      background: white;
+      padding: 30px 40px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 50px;
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 1s ease forwards;
+    }
+    section:nth-child(2) { animation-delay: 0.3s; }
+    section:nth-child(3) { animation-delay: 0.6s; }
+    section:nth-child(4) { animation-delay: 0.9s; }
+    section:nth-child(5) { animation-delay: 1.2s; }
+
+    h2 {
+      color: #0066cc;
+      margin-bottom: 15px;
+      border-bottom: 3px solid #0066cc;
+      display: inline-block;
+      padding-bottom: 8px;
+      font-weight: 700;
+    }
+    h3 {
+      margin-top: 20px;
+      color: #004a99;
+    }
+
+    p {
+      margin-top: 10px;
+      color: #444;
+    }
+
+    /* Service details list */
+    ul.service-list {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin-top: 10px;
+      color: #555;
+    }
+    ul.service-list li {
+      margin-bottom: 8px;
+    }
+
+    /* Contact form styles */
+    form {
+      margin-top: 20px;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      margin-top: 18px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #bbb;
+      border-radius: 6px;
+      font-size: 1em;
+      transition: border-color 0.3s ease;
+    }
+    input:focus, textarea:focus {
+      border-color: #0066cc;
+      outline: none;
+    }
+    button {
+      margin-top: 22px;
+      background-color: #0066cc;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      font-size: 1.1em;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.35s ease;
+    }
+    button:hover {
+      background-color: #004a99;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #004a99;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      position: sticky;
+      bottom: 0;
+      font-size: 0.95em;
+      font-weight: 500;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2em;
+      }
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+      nav a {
+        margin: 5px 0;
+      }
+      .container {
+        margin: 20px 10px 60px 10px;
+        padding: 20px;
+      }
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>OG Group</h1>
+    <p>Your Partner in UI/UX Design, Web Development & Digital Marketing</p>
+  </header>
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="container">
+    <section id="about">
+      <h2>About Us</h2>
+      <p>At OG Group, we are passionate about empowering businesses to grow in the digital landscape. Our skilled team combines creativity and technical expertise to deliver outstanding digital solutions that engage users and drive results.</p>
+    </section>
+    <section id="services">
+      <h2>Our Services</h2>
+
+      <h3>UI/UX Design</h3>
+      <p>We craft engaging, intuitive, and beautiful user interfaces that enhance user experience and help your brand stand out.</p>
+      <ul class="service-list">
+        <li>User research and persona development</li>
+        <li>Wireframing and prototyping</li>
+        <li>Responsive and accessible design</li>
+        <li>Usability testing and optimization</li>
+      </ul>
+
+      <h3>Web Development</h3>
+      <p>Our development team builds responsive, high-performance, and scalable websites tailored to your business goals using the latest technologies.</p>
+      <ul class="service-list">
+        <li>Custom website development</li>
+        <li>Front-end and back-end solutions</li>
+        <li>CMS integration (WordPress, etc.)</li>
+        <li>E-commerce platforms</li>
+        <li>Website maintenance and support</li>
+      </ul>
+
+      <h3>Digital Marketing</h3>
+      <p>We design data-driven digital marketing campaigns that increase your online visibility, engage your audience, and boost conversions.</p>
+      <ul class="service-list">
+        <li>SEO (Search Engine Optimization)</li>
+        <li>Social media marketing</li>
+        <li>Content marketing and strategy</li>
+        <li>Pay-per-click campaigns (Google Ads, Facebook Ads)</li>
+        <li>Email marketing and automation</li>
+      </ul>
+    </section>
+    <section id="portfolio">
+      <h2>Portfolio</h2>
+      <p>Our portfolio showcases a variety of projects from innovative UI/UX designs, custom websites to result-oriented marketing campaigns. Stay tuned for our upcoming highlights.</p>
+    </section>
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Your email address" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" placeholder="Your message here..." rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </div>
+  <footer>
+    <p>© 2025 OG Group. All rights reserved.</p>
+  </footer>
+</body>
+</html>
